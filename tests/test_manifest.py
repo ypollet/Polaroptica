@@ -1,4 +1,4 @@
-"""The manifest schema of polaroptica (rotation.json), on top of the common one of optica_core."""
+"""The manifest schema of polaroptica (polar.json), on top of the common one of optica_core."""
 
 import copy
 import glob
@@ -71,9 +71,9 @@ def test_mistakes_are_refused(check, mistake):
 
 
 # the manifests of the data folder, when there is one (it isn't in git)
-@pytest.mark.parametrize("path", sorted(glob.glob(os.path.join(DATA, "**", "rotation.json"), recursive=True)) or [None])
+@pytest.mark.parametrize("path", sorted(glob.glob(os.path.join(DATA, "**", "polar.json"), recursive=True)) or [None])
 def test_data(check, path):
     if path is None:
-        pytest.skip("no rotation.json in data/")
+        pytest.skip("no polar.json in data/")
     with open(path) as f:
         assert errors(check, json.load(f)) == []

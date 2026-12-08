@@ -4,9 +4,9 @@ from optica_core import Dataset, acquisition, create_app, image, project
 
 
 class RotationDataset(Dataset):
-    """Images of an object under polarized light rotated around it (rotation.json)."""
+    """Images of an object under polarized light rotated around it (polar.json)."""
 
-    manifest = "rotation.json"
+    manifest = "polar.json"
     viewer = "polaroptica"
 
     def images(self, id):

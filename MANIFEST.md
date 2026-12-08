@@ -1,4 +1,4 @@
-# Polaroptica manifest: `rotation.json`
+# Polaroptica manifest: `polar.json`
 
 The fields polaroptica adds to the common manifest ([core/MANIFEST.md](../core/MANIFEST.md)). The JSON Schema is [`manifest.schema.json`](manifest.schema.json).
 
@@ -11,5 +11,5 @@ The fields polaroptica adds to the common manifest ([core/MANIFEST.md](../core/M
 Check a manifest (the tests in `tests/test_manifest.py` check every manifest of `data/`):
 
 ```bash
-python -m optica_core.schema manifest.schema.json data/<object>/rotation.json
+python -m optica_core.schema manifest.schema.json data/<object>/polar.json
 ```

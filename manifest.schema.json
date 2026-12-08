@@ -1,7 +1,7 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "$id": "urn:optica:polaroptica:manifest:1",
-    "title": "Polaroptica manifest (rotation.json), version 1",
+    "title": "Polaroptica manifest (polar.json), version 1",
     "description": "Images taken while the polarizers rotate. The common fields are in core/api/optica_core/manifest.schema.json.",
     "allOf": [
         {
