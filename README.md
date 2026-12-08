@@ -1,6 +1,10 @@
+# Demo
+
+You can find here a [live demo](https://test-orthancproxy.africamuseum.be/polaroptica/ui/index.html?object=e410bf42-c93c4191-43c17b26-a432fa29-d6ba6190)
+
 # Polaroptica (core)
 
-Polaroptica rebuilt on [`core/`](../core): the viewers, landmark and distance lists, menu, models and data layer come from `optica-core` and `optica_core`; this folder only keeps what is specific to rotated polarized light.
+Polaroptica rebuilt on [`Optica-core`](https://github.com/ypollet/Optica-core): the viewers, landmark and distance lists, menu, models and data layer come from `optica-core` and `optica_core`; this folder only keeps what is specific to rotated polarized light.
 
 - `src/data/models/rotation.ts`: `RotationImage` (an image with its angle), `RotationAcquisition` (wraps around 360°, angle → image), `PolarDistance` (all its landmarks on the same angle).
 - `src/lib/stores.ts`: the project, the annotations and the settings.
